@@ -33,3 +33,9 @@ ClaudMotion : références `MotionRig`, `MotionPhysics`, `MotionLOD` du cahier d
 - **Non effectués :** import réel ClaudMotion Studio, visualisation de la cape portée, rendu Minecraft 1.21.11, mesures de TPS/FPS, fusion au pack existant.
 
 Statut : **V1 artistique réalisée et livrée dans le chat**, **intégration de jeu à faire**.
+
+## Mise à jour du 27 décembre 2026
+- Le ZIP V1 du chat n'ayant jamais été déposé ici, les six capes ont été **redessinées** d'après les palettes ci-dessus : `capes/` (512×256, 16 images animées, compatibles élytres) et `capes-legeres/` (256×128, fixes).
+- Les cinq ZIP de la release v1 ont été inventoriés : tous sains ; le plus complet est `capesperso-65b5d6251f.zip` (16 capes). Aucun n'a été modifié.
+- Le mécanisme réel est le plugin CapesPerso (ItemDisplay). Le mouvement du tissu est dans sa version 1.3.0.
+- Reste à faire : essai sur un vrai serveur et vérification visuelle en jeu.
